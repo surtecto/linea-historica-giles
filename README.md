@@ -3,7 +3,7 @@
 Línea histórica del Partido de San Andrés de Giles (Provincia de Buenos Aires), de 1699 a hoy.
 Cada hecho es un círculo que contiene a los anteriores: avanzar en el tiempo agranda el círculo; volver, lo achica.
 
-- 170 hechos en tres capas: Pueblo, Campo y Contexto. Las pérdidas van en trazo cortado.
+- 240 hechos en tres capas: Pueblo, Campo y Contexto. Las pérdidas van en trazo cortado.
 - 33 hechos de la historia nacional, sincronizados con el año que se recorre.
 - Población del partido según el padrón de 1836 y los censos nacionales.
 - Gobierno local de cada año (juez de paz, intendente o comisionado) según la «Historia de nuestras autoridades» del Digesto Gilense: https://surtecto.github.io/HCD-SAG-Digesto2026/autoridades.html
@@ -28,7 +28,7 @@ todavía no envía y ofrece copiar el texto.
 
 ## Fuentes
 
-Las fuentes de cada hecho están enlazadas en su ficha. Principales: «Síntesis histórica» de Héctor F. Felice
+Las fuentes de cada hecho figuran en su ficha, con enlace cuando están en línea. Principales: las memorias de Vicente Cutillas (manuscrito de 1850–1890, editado por la Municipalidad en 1938), la «Historia de la Ciudad y del Partido de San Andrés de Giles» de Víctor A. Lapeyrette (1941), la «Historia de San Andrés de Giles 1930–1980» de Secundino N. García (2000), la «Síntesis histórica» de Héctor F. Felice
 (Municipalidad de San Andrés de Giles), libro del Hospital Municipal, registros de cementerios, buscador de
 ordenanzas del Honorable Concejo Deliberante, Boletín Oficial municipal, normas.gba.gob.ar, INDEC y prensa local y regional.
 
@@ -96,6 +96,26 @@ Cada una lleva el sello «Recreación · IA · 2026» en la imagen y la aclaraci
 - `img/F2022a.jpg` · Imagen generada con IA (Figma) a partir de la investigación de la línea · no es un documento de época · archivo de J. P. Addesso
 - `img/F2022b.jpg` · Imagen generada con IA (Figma) a partir de la investigación de la línea · no es un documento de época · archivo de J. P. Addesso
 - `img/F2022c.jpg` · Imagen generada con IA (Figma) a partir de la investigación de la línea · no es un documento de época · archivo de J. P. Addesso
+- `img/FB1809.jpg` · Imagen generada con IA (Figma) a partir de la bibliografía histórica local · no es un documento de época · archivo de J. P. Addesso
+- `img/FB1820.jpg` · Imagen generada con IA (Figma) a partir de la bibliografía histórica local · no es un documento de época · archivo de J. P. Addesso
+- `img/FB1834.jpg` · Imagen generada con IA (Figma) a partir de la bibliografía histórica local · no es un documento de época · archivo de J. P. Addesso
+- `img/FB1837.jpg` · Imagen generada con IA (Figma) a partir de la bibliografía histórica local · no es un documento de época · archivo de J. P. Addesso
+- `img/FB1840.jpg` · Imagen generada con IA (Figma) a partir de la bibliografía histórica local · no es un documento de época · archivo de J. P. Addesso
+- `img/FB1850.jpg` · Imagen generada con IA (Figma) a partir de la bibliografía histórica local · no es un documento de época · archivo de J. P. Addesso
+- `img/FB1851.jpg` · Imagen generada con IA (Figma) a partir de la bibliografía histórica local · no es un documento de época · archivo de J. P. Addesso
+- `img/FB1852.jpg` · Imagen generada con IA (Figma) a partir de la bibliografía histórica local · no es un documento de época · archivo de J. P. Addesso
+- `img/FB1854.jpg` · Imagen generada con IA (Figma) a partir de la bibliografía histórica local · no es un documento de época · archivo de J. P. Addesso
+- `img/FB1855.jpg` · Imagen generada con IA (Figma) a partir de la bibliografía histórica local · no es un documento de época · archivo de J. P. Addesso
+- `img/FB1861.jpg` · Imagen generada con IA (Figma) a partir de la bibliografía histórica local · no es un documento de época · archivo de J. P. Addesso
+- `img/FB1863.jpg` · Imagen generada con IA (Figma) a partir de la bibliografía histórica local · no es un documento de época · archivo de J. P. Addesso
+- `img/FB1864.jpg` · Imagen generada con IA (Figma) a partir de la bibliografía histórica local · no es un documento de época · archivo de J. P. Addesso
+- `img/FB1872.jpg` · Imagen generada con IA (Figma) a partir de la bibliografía histórica local · no es un documento de época · archivo de J. P. Addesso
+- `img/FB1881.jpg` · Imagen generada con IA (Figma) a partir de la bibliografía histórica local · no es un documento de época · archivo de J. P. Addesso
+- `img/FB1884.jpg` · Imagen generada con IA (Figma) a partir de la bibliografía histórica local · no es un documento de época · archivo de J. P. Addesso
+- `img/FB1890.jpg` · Imagen generada con IA (Figma) a partir de la bibliografía histórica local · no es un documento de época · archivo de J. P. Addesso
+- `img/FB1893.jpg` · Imagen generada con IA (Figma) a partir de la bibliografía histórica local · no es un documento de época · archivo de J. P. Addesso
+- `img/FB1895.jpg` · Imagen generada con IA (Figma) a partir de la bibliografía histórica local · no es un documento de época · archivo de J. P. Addesso
+- `img/FB1910.jpg` · Imagen generada con IA (Figma) a partir de la bibliografía histórica local · no es un documento de época · archivo de J. P. Addesso
 - `img/L01.jpg` · Jose Bermudes · Dominio público · https://commons.wikimedia.org/wiki/File:Plano_de_la_ciudad_de_Buenos_Aires,_en_esa_%C3%A9poca_Buenos_Ayres,_en_1713.jpg
 - `img/L02.jpg` · Johann Moritz Rugendas · Dominio público · https://commons.wikimedia.org/wiki/File:Mauricio_rugendas_-_el_malon.jpg
 - `img/L03.jpg` · Juan León Pallière · Dominio público · https://commons.wikimedia.org/wiki/File:Pulper%C3%ADa_de_campa%C3%B1a_-_Buenos_Aires,_seg%C3%BAn_Palli%C3%A8re.tif
