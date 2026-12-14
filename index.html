@@ -77,6 +77,62 @@ body>.app{height:auto;flex:1 1 auto;min-height:0}
 
 .brand{align-self:center;flex:none;display:block;line-height:0;border-radius:50%}
 .brand img{display:block;width:34px;height:34px}
+
+/* Textos sobre la historia de Giles */
+.btn-txt{border-color:var(--diazo);color:var(--diazo)}
+.btn-txt:hover{background:var(--diazo);color:var(--sheet);border-color:var(--diazo)}
+.tx-body{max-width:1040px;margin:0 auto}
+.tx-intro{font-family:var(--f-read);font-size:19px;line-height:1.45;max-width:46em;margin:4px 0 22px}
+.tx-group{font-family:var(--f-ui);font-size:13px;font-stretch:85%;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--carmin);margin:26px 0 12px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.tx-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.tx-card{display:grid;grid-template-columns:118px 1fr;gap:16px;background:var(--sheet);border:1px solid var(--line);padding:14px}
+.tx-cover{position:relative;display:block;width:118px;aspect-ratio:2/3;padding:0;border:0;background:var(--panel);cursor:pointer;box-shadow:3px 4px 0 var(--line-2),0 1px 6px rgba(16,47,78,.18)}
+.tx-cover img{width:100%;height:100%;object-fit:cover;display:block}
+.tx-cover::before{content:"";position:absolute;inset:0 auto 0 0;width:7px;background:linear-gradient(90deg,rgba(0,0,0,.28),rgba(0,0,0,0))}
+.tx-cover[disabled]{cursor:default}
+.tx-cover:focus-visible{outline:2px solid var(--diazo);outline-offset:3px}
+.tx-info{display:flex;flex-direction:column;gap:5px;min-width:0}
+.tx-state{align-self:flex-start;font-size:11px;font-stretch:85%;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:2px 7px;border:1px solid currentColor}
+.tx-state.done{color:var(--diazo)} .tx-state.wip{color:var(--carmin)}
+.tx-info h4{margin:2px 0 0;font-family:var(--f-read);font-size:20px;line-height:1.15;font-weight:700}
+.tx-auth{margin:0;font-family:var(--f-read);font-style:italic;font-size:16px;color:var(--ink-2)}
+.tx-meta{margin:0;font-size:12.5px;color:var(--ink-2);line-height:1.35}
+.tx-desc{margin:4px 0 0;font-family:var(--f-read);font-size:15.5px;line-height:1.4}
+.tx-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:8px}
+.tx-btns a.btn{text-decoration:none;color:inherit}
+.tx-btns .btn-read{background:var(--diazo);border-color:var(--diazo);color:var(--sheet)}
+.tx-btns .btn-read:hover{filter:brightness(1.08)}
+.tx-note{font-family:var(--f-read);font-style:italic;font-size:15px;color:var(--ink-2);margin:28px 0 0;max-width:46em}
+@media (max-width:620px){.tx-card{grid-template-columns:92px 1fr;gap:12px;padding:12px}.tx-cover{width:92px}.tx-info h4{font-size:18px}}
+
+/* lector con forma de libro */
+.overlay.lector{background:radial-gradient(ellipse at 50% 42%,#164673 0%,#0A2A4A 62%,#06192d 100%);color:#F3F8FD;padding:0;overflow:hidden;display:flex;flex-direction:column}
+.overlay.lector[hidden]{display:none}
+.lc-head{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:max(12px,env(safe-area-inset-top,0px)) max(18px,env(safe-area-inset-right,0px)) 10px max(18px,env(safe-area-inset-left,0px));border-bottom:1px solid rgba(243,248,253,.16)}
+.lc-t{min-width:0}
+.lc-t h2{margin:0;font-family:var(--f-read);font-weight:700;font-size:19px;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lc-t p{margin:2px 0 0;font-family:var(--f-read);font-style:italic;font-size:14.5px;color:#A9C6E2}
+.lc-actions{display:flex;gap:8px;flex:none}
+.lector .btn{color:#F3F8FD;border-color:rgba(243,248,253,.45)}
+.lector .btn:hover{border-color:#F3F8FD}
+.lector .lc-dl{text-decoration:none;background:#D86E05;border-color:#D86E05;color:#fff}
+.lector .lc-dl:hover{filter:brightness(1.08);border-color:#D86E05}
+.lc-stage{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;padding:14px 8px;position:relative}
+.lc-wait{font-family:var(--f-read);font-style:italic;color:#A9C6E2}
+.lc-book{filter:drop-shadow(0 18px 26px rgba(0,0,0,.45))}
+.lc-page{background:#FBF8F1;overflow:hidden}
+.lc-page img{display:block;width:100%;height:100%;object-fit:contain;user-select:none;-webkit-user-drag:none;mix-blend-mode:multiply}
+.lc-book{position:relative}
+.lc-book.open::after{content:"";position:absolute;top:0;bottom:0;left:50%;width:70px;transform:translateX(-50%);pointer-events:none;z-index:5;background:linear-gradient(90deg,rgba(40,25,10,0) 0,rgba(40,25,10,.10) 30%,rgba(40,25,10,.30) 49%,rgba(255,255,255,.18) 50.5%,rgba(40,25,10,.12) 62%,rgba(40,25,10,0) 100%)}
+.lc-page.--left{box-shadow:inset -14px 0 22px -14px rgba(60,40,20,.38)}
+.lc-page.--right{box-shadow:inset 14px 0 22px -14px rgba(60,40,20,.38)}
+.lc-bar{display:flex;align-items:center;gap:12px;justify-content:center;padding:10px max(18px,env(safe-area-inset-right,0px)) max(14px,env(safe-area-inset-bottom,0px)) max(18px,env(safe-area-inset-left,0px));border-top:1px solid rgba(243,248,253,.16)}
+.lc-nav{width:42px;height:42px;border-radius:50%;border:1px solid rgba(243,248,253,.45);background:transparent;color:#F3F8FD;font-size:26px;line-height:1;cursor:pointer;flex:none}
+.lc-nav:hover{background:rgba(243,248,253,.12)}
+.lc-nav[disabled]{opacity:.3;cursor:default}
+#lc-range{flex:1;max-width:520px;accent-color:#D86E05}
+.lc-pg{white-space:nowrap;min-width:9.5em;text-align:center;font-size:13px;font-stretch:88%;letter-spacing:.06em;color:#DCEBFA}
+@media (max-width:620px){.lc-dl-l{display:none}.lc-actions .lc-dl{padding:6px 10px}.lc-t h2{font-size:16px}.lc-pg{min-width:7em}}
 /* Cartel de obra */
 .obra{align-self:center;flex:none;display:inline-flex;align-items:stretch;border:1.5px solid var(--amarillo);color:var(--amarillo);font-family:var(--f-ui);font-stretch:78%;font-weight:700;font-size:11.5px;letter-spacing:.13em;text-transform:uppercase;line-height:1;transform:rotate(-1.2deg);cursor:default}
 .obra i{width:15px;flex:none;background:repeating-linear-gradient(-45deg,var(--amarillo) 0 4px,transparent 4px 8px)}
@@ -382,6 +438,7 @@ body>.app{height:auto;flex:1 1 auto;min-height:0}
       <button class="layer famlayer" id="famlayer" aria-pressed="true"><i></i>Familias</button>
       <span class="loss-key"><i></i>Pérdidas</span>
       <button class="btn btn-fam" id="btn-aportar" aria-haspopup="dialog">Aportar un hecho</button>
+      <button class="btn btn-txt" id="btn-textos" aria-haspopup="dialog">Textos</button>
       <button class="btn" id="btn-index" aria-haspopup="dialog">Índice</button>
     </div>
   </header>
@@ -452,6 +509,32 @@ body>.app{height:auto;flex:1 1 auto;min-height:0}
   <div class="ov-head"><h2 id="ix-title">Índice</h2><button class="btn" id="ix-close">Cerrar</button></div>
   <div class="ix-body" id="ix-body"></div>
   <div class="about" id="about"></div>
+</div>
+
+<div class="overlay" id="textos" role="dialog" aria-modal="true" aria-labelledby="tx-title" hidden>
+  <div class="ov-head"><h2 id="tx-title">Textos sobre la historia de Giles</h2><button class="btn" id="tx-close">Cerrar</button></div>
+  <div class="tx-body">
+    <p class="tx-intro">Los libros que escribieron la historia de Giles antes que esta línea, digitalizados para leerlos acá como un libro o descargarlos en PDF. Algunos están completos; otros se están digitalizando y se suman por entregas.</p>
+    <h3 class="tx-group">Digitalizados</h3>
+    <div class="tx-list" id="tx-done"></div>
+    <h3 class="tx-group">En proceso</h3>
+    <div class="tx-list" id="tx-wip"></div>
+    <p class="tx-note">Las ediciones digitales respetan la grafía y las erratas de los originales. Si tenés un ejemplar de alguno de estos libros, o de otro texto sobre la historia de Giles, escribí desde «Aportar un hecho».</p>
+  </div>
+</div>
+
+<div class="overlay lector" id="lector" role="dialog" aria-modal="true" aria-labelledby="lc-title" hidden>
+  <div class="lc-head">
+    <div class="lc-t"><h2 id="lc-title"></h2><p id="lc-author"></p></div>
+    <div class="lc-actions"><a class="btn lc-dl" id="lc-dl" download><span class="lc-dl-l">Descargar </span>PDF</a><button class="btn" id="lc-close">Cerrar</button></div>
+  </div>
+  <div class="lc-stage" id="lc-stage"><p class="lc-wait" id="lc-wait">Abriendo el libro…</p></div>
+  <div class="lc-bar">
+    <button class="lc-nav" id="lc-prev" aria-label="Página anterior">‹</button>
+    <input type="range" id="lc-range" min="1" value="1" aria-label="Ir a la página">
+    <span class="lc-pg" id="lc-pg" aria-live="polite"></span>
+    <button class="lc-nav" id="lc-next" aria-label="Página siguiente">›</button>
+  </div>
 </div>
 
 <div class="overlay lb" id="lb" role="dialog" aria-modal="true" aria-labelledby="lb-title" hidden>
@@ -993,9 +1076,9 @@ function buildIndex(){
   sec.append(ol); body.append(sec);
   const ab = $('about'); ab.innerHTML = ''; (RAW.acerca || []).forEach(t => { const p = document.createElement('p'); p.textContent = t; ab.append(p); });
 }
-let lastFocus = null;
-function openOv(id, focusId){ stopPlay(); lastFocus = document.activeElement; $(id).hidden = false; $(focusId).focus(); }
-function closeOv(id){ $(id).hidden = true; if (lastFocus && lastFocus.focus) lastFocus.focus(); }
+const ovStack = [];
+function openOv(id, focusId){ stopPlay(); ovStack.push([id, document.activeElement]); $(id).hidden = false; $(focusId).focus(); }
+function closeOv(id){ $(id).hidden = true; const k = ovStack.map(o => o[0]).lastIndexOf(id); const f = k >= 0 ? ovStack.splice(k, 1)[0][1] : null; if (f && f.focus) f.focus(); }
 $('btn-index').addEventListener('click', () => openOv('index', 'ix-close'));
 $('ix-close').addEventListener('click', () => closeOv('index'));
 $('lb-close').addEventListener('click', () => closeOv('lb'));
@@ -1022,8 +1105,132 @@ function startPlay(){ playing = true; $('play').setAttribute('aria-pressed','tru
 $('play').addEventListener('click', () => playing ? stopPlay() : startPlay());
 $('prev').addEventListener('click', () => { stopPlay(); step(-1); });
 $('next').addEventListener('click', () => { stopPlay(); step(1); });
+
+// ---- Textos sobre la historia de Giles ----
+const TEXTOS = [
+  { id:'garcia', estado:'done', dir:'textos/garcia-historia-1930-1980/', paginas:134, ratio:900/1274,
+    titulo:'Historia de San Andrés de Giles, 1930–1980', autor:'Secundino Néstor García',
+    meta:'Centro de Estudios Históricos «Pbro. Vicente Piñero» · Biblioteca Popular «Alberdi», en el centenario de su fundación, pre-edición 2000',
+    desc:'La vida política, económica y social del partido entre 1930 y 1980, en nueve capítulos por período, con índice temático y fuentes documentales.',
+    estadoTxt:'Edición facsimilar completa · 134 páginas',
+    pdfs:[{ f:'Garcia-Historia-de-San-Andres-de-Giles-1930-1980.pdf', t:'Descargar PDF' }] },
+  { id:'cutillas', estado:'done', dir:'textos/cutillas-apuntes-historicos/', paginas:67, ratio:900/1381,
+    titulo:'Apuntes históricos de San Andrés de Giles', autor:'Vicente Cutillas (1795–1891)',
+    meta:'Escritos para su hija Anastasia. Transcripción fiel a la grafía original',
+    desc:'La vida de Vicente Cutillas, nacido en Benferri (Valencia) en 1795, y los primeros tiempos del pueblo: los solares, el juzgado, el cementerio y el templo, con documentos de época.',
+    estadoTxt:'Transcripción completa · 67 páginas',
+    pdfs:[{ f:'Cutillas-Apuntes-historicos-de-San-Andres-de-Giles.pdf', t:'Descargar PDF' }] },
+  { id:'lapeyrette', estado:'wip', dir:'textos/lapeyrette-historia-1941/', paginas:27, ratio:900/1300,
+    titulo:'Historia de la Ciudad y del Partido de San Andrés de Giles', autor:'Víctor Alberto Lapeyrette',
+    meta:'Edición del autor · Imprenta «Herrera», Mercedes, 1941 · 191 páginas según los registros de la época',
+    desc:'Desde las tolderías querandíes hasta 1940. La entrega 1 reúne la tapa, los preliminares y las primeras páginas, hasta la 73. Se suma un estudio sobre el autor y el libro.',
+    estadoTxt:'Edición facsimilar · entrega 1',
+    pdfs:[{ f:'Lapeyrette-Historia-de-San-Andres-de-Giles-1941-entrega-1.pdf', t:'Descargar entrega 1' },
+          { f:'Lapeyrette-informe-de-investigacion.pdf', t:'Estudio del libro (PDF)' }] },
+  { id:'origen1938', estado:'wip', dir:'textos/origen-1938/', paginas:0,
+    titulo:'San Andrés de Giles. Origen y principales hechos de su evolución hasta nuestros días', autor:'Publicación oficial',
+    meta:'Casa «Damiano», Buenos Aires, 1938',
+    desc:'Por ahora está digitalizada la tapa. El resto del libro se suma en las próximas entregas.',
+    estadoTxt:'Digitalización iniciada',
+    pdfs:[] },
+];
+const pad3 = n => String(n).padStart(3, '0');
+function txCard(b){
+  const el = document.createElement('article'); el.className = 'tx-card';
+  const cover = document.createElement('button'); cover.className = 'tx-cover'; cover.type = 'button';
+  cover.innerHTML = `<img src="${b.dir}tapa.jpg" alt="" loading="lazy">`;
+  if (b.paginas){ cover.setAttribute('aria-label', 'Leer ' + b.titulo); cover.onclick = () => openBook(b); }
+  else { cover.setAttribute('aria-label', 'Ver la tapa de ' + b.titulo);
+         cover.onclick = () => { $('lb-img').src = b.dir + 'tapa-grande.jpg'; $('lb-img').alt = 'Tapa de ' + b.titulo; $('lb-title').textContent = b.titulo; $('lb-cap').textContent = b.meta; $('lb-credit').textContent = 'Escaneo de un ejemplar impreso'; openOv('lb', 'lb-close'); }; }
+  const info = document.createElement('div'); info.className = 'tx-info';
+  info.innerHTML = `<span class="tx-state ${b.estado}">${b.estadoTxt}</span><h4></h4><p class="tx-auth"></p><p class="tx-meta"></p><p class="tx-desc"></p><div class="tx-btns"></div>`;
+  info.querySelector('h4').textContent = b.titulo; info.querySelector('.tx-auth').textContent = b.autor;
+  info.querySelector('.tx-meta').textContent = b.meta; info.querySelector('.tx-desc').textContent = b.desc;
+  const btns = info.querySelector('.tx-btns');
+  if (b.paginas){ const r = document.createElement('button'); r.className = 'btn btn-read'; r.type = 'button'; r.textContent = 'Leer como libro'; r.onclick = () => openBook(b); btns.appendChild(r); }
+  b.pdfs.forEach(d => { const a = document.createElement('a'); a.className = 'btn'; a.href = b.dir + d.f; a.download = d.f; a.textContent = d.t; btns.appendChild(a); });
+  el.append(cover, info); return el;
+}
+TEXTOS.forEach(b => $(b.estado === 'done' ? 'tx-done' : 'tx-wip').appendChild(txCard(b)));
+$('btn-textos').addEventListener('click', () => openOv('textos', 'tx-close'));
+$('tx-close').addEventListener('click', () => closeOv('textos'));
+
+let flip = null, book = null, flipLib = null, flipPage = 0;
+function loadFlipLib(){
+  if (flipLib) return flipLib;
+  flipLib = new Promise((ok, ko) => { const sc = document.createElement('script'); sc.src = 'textos/page-flip.browser.js'; sc.onload = ok; sc.onerror = ko; document.head.appendChild(sc); });
+  return flipLib;
+}
+function lazyPages(i){
+  if (!book) return;
+  const imgs = $('lc-stage').querySelectorAll('img[data-src]');
+  imgs.forEach(im => { const k = +im.dataset.k; if (k >= i - 4 && k <= i + 7){ im.src = im.dataset.src; im.removeAttribute('data-src'); } });
+}
+function lcStatus(i){
+  const n = book.paginas, two = flip && flip.getOrientation && flip.getOrientation() === 'landscape';
+  let txt;
+  if (two && i > 0 && i < n - 1){ const a = i % 2 ? i : i - 1; txt = `Páginas ${a + 1}–${Math.min(a + 2, n)} de ${n}`; }
+  else txt = `Página ${i + 1} de ${n}`;
+  $('lc-pg').textContent = txt; $('lc-range').value = i + 1;
+  $('lc-prev').disabled = i <= 0; $('lc-next').disabled = i >= n - 1;
+}
+function buildBook(start){
+  const stage = $('lc-stage');
+  if (flip){ try { flip.destroy(); } catch(e){} flip = null; }
+  stage.innerHTML = '';
+  const n = book.paginas;
+  const availH = stage.clientHeight - 28, availW = stage.clientWidth - 16;
+  const portrait = availW < 2 * availH * book.ratio * 0.82 && availW < 820;
+  let h = availH, w = Math.round(h * book.ratio);
+  const cols = portrait ? 1 : 2;
+  if (w * cols > availW){ w = Math.floor(availW / cols); h = Math.round(w / book.ratio); }
+  const holder = document.createElement('div'); holder.className = 'lc-book';
+  stage.appendChild(holder);
+  const pages = [];
+  for (let k = 0; k < n; k++){
+    const d = document.createElement('div'); d.className = 'lc-page';
+    if (k === 0 || k === n - 1) d.dataset.density = 'hard';
+    const im = document.createElement('img'); im.alt = `Página ${k + 1}`; im.dataset.k = k; im.dataset.src = book.dir + 'paginas/' + pad3(k + 1) + '.jpg'; im.draggable = false;
+    d.appendChild(im); pages.push(d);
+  }
+  flip = new St.PageFlip(holder, { width: w, height: h, size: 'fixed', showCover: true, usePortrait: portrait, autoSize: false,
+    maxShadowOpacity: 0.45, drawShadow: true, flippingTime: 650, mobileScrollSupport: false, startPage: Math.min(start, n - 1) });
+  flip.loadFromHTML(pages);
+  if (portrait && flip.getOrientation() !== 'portrait') holder.style.width = w + 'px';
+  const spine = i => holder.classList.toggle('open', !portrait && i > 0 && i < n - 1);
+  flip.on('flip', e => { flipPage = e.data; lazyPages(e.data); lcStatus(e.data); spine(e.data); });
+  flip.on('changeState', e => { if (e.data !== 'read') holder.classList.remove('open'); else spine(flip.getCurrentPageIndex()); });
+  spine(start);
+  flip.on('changeOrientation', () => lcStatus(flip.getCurrentPageIndex()));
+  lazyPages(start); lcStatus(start);
+}
+async function openBook(b){
+  book = b; flipPage = 0;
+  $('lc-title').textContent = b.titulo; $('lc-author').textContent = b.autor;
+  $('lc-dl').href = b.dir + b.pdfs[0].f; $('lc-dl').setAttribute('download', b.pdfs[0].f);
+  $('lc-range').max = b.paginas; $('lc-range').value = 1;
+  $('lc-stage').innerHTML = '<p class="lc-wait">Abriendo el libro…</p>';
+  openOv('lector', 'lc-close');
+  try { await loadFlipLib(); } catch(e){ $('lc-stage').innerHTML = '<p class="lc-wait">No se pudo abrir el lector. Podés descargar el PDF.</p>'; return; }
+  requestAnimationFrame(() => buildBook(0));
+}
+function closeBook(){ if (flip){ try { flip.destroy(); } catch(e){} flip = null; } $('lc-stage').innerHTML = ''; closeOv('lector'); }
+$('lc-close').addEventListener('click', closeBook);
+$('lc-prev').addEventListener('click', () => flip && flip.flipPrev());
+$('lc-next').addEventListener('click', () => flip && flip.flipNext());
+$('lc-range').addEventListener('input', e => { const i = +e.target.value - 1; $('lc-pg').textContent = `Página ${i + 1} de ${book.paginas}`; });
+$('lc-range').addEventListener('change', e => { if (!flip) return; const i = +e.target.value - 1; flip.turnToPage(i); flipPage = i; lazyPages(i); lcStatus(i); });
+let lcResize = null;
+addEventListener('resize', () => { if ($('lector').hidden || !flip) return; clearTimeout(lcResize); lcResize = setTimeout(() => buildBook(flip.getCurrentPageIndex()), 250); });
 addEventListener('keydown', ev => {
-  const ov = [...document.querySelectorAll('.overlay')].find(o => !o.hidden);
+  const ov = [...document.querySelectorAll('.overlay')].reverse().find(o => !o.hidden);
+  if (ov && ov.id === 'lector' && flip){
+    if (ev.key === 'ArrowRight' || ev.key === 'PageDown'){ ev.preventDefault(); flip.flipNext(); return; }
+    if (ev.key === 'ArrowLeft' || ev.key === 'PageUp'){ ev.preventDefault(); flip.flipPrev(); return; }
+    if (ev.key === 'Home'){ flip.turnToPage(0); lazyPages(0); lcStatus(0); return; }
+    if (ev.key === 'End'){ const e = book.paginas - 1; flip.turnToPage(e); lazyPages(e); lcStatus(e); return; }
+    if (ev.key === 'Escape'){ closeBook(); return; }
+  }
   if (ov){ if (ev.key === 'Escape') closeOv(ov.id); return; }
   if (ev.target.closest && ev.target.closest('button,a') && (ev.key === ' ' || ev.key === 'Enter')) return;
   const k = ev.key;

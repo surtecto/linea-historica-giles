@@ -187,3 +187,12 @@ Cada una lleva el sello «Recreación · IA · 2026» en la imagen y la aclaraci
 - `img/PAT_1.jpg` · Registro del Patrimonio Cultural de San Andrés de Giles · Comisión Municipal Asesora de Patrimonio Cultural · https://surtecto.github.io/WEB-Patrimonio/
 - `img/PAT_83.jpg` · Registro del Patrimonio Cultural de San Andrés de Giles · Comisión Municipal Asesora de Patrimonio Cultural · https://surtecto.github.io/WEB-Patrimonio/
 - `img/PAT_93.jpg` · Registro del Patrimonio Cultural de San Andrés de Giles · Comisión Municipal Asesora de Patrimonio Cultural · https://surtecto.github.io/WEB-Patrimonio/
+
+## Textos sobre la historia de Giles
+
+El botón «Textos» abre la biblioteca de la línea: los libros escritos sobre la historia de Giles, para leer en un
+visor con forma de libro o descargar en PDF. Cada obra vive en `textos/<obra>/`, con su PDF, su tapa (`tapa.jpg`)
+y las páginas en `paginas/001.jpg`, `002.jpg`… La lista está en la constante `TEXTOS` de `index.html`: para sumar
+una entrega, se reemplazan el PDF y las páginas, y se actualiza la cantidad de páginas y el estado.
+El visor usa StPageFlip (licencia MIT, `textos/page-flip.browser.js`).
+Publicado con autorización de Juan Patricio Addesso.
