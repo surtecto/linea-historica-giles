@@ -514,7 +514,7 @@ body>.app{height:auto;flex:1 1 auto;min-height:0}
 <div class="overlay" id="textos" role="dialog" aria-modal="true" aria-labelledby="tx-title" hidden>
   <div class="ov-head"><h2 id="tx-title">Textos sobre la historia de Giles</h2><button class="btn" id="tx-close">Cerrar</button></div>
   <div class="tx-body">
-    <p class="tx-intro">Los libros que escribieron la historia de Giles antes que esta línea, digitalizados para leerlos acá como un libro o descargarlos en PDF. Algunos están completos; otros se están digitalizando y se suman por entregas.</p>
+    <p class="tx-intro">Los libros que escribieron la historia de Giles antes que esta línea, digitalizados para leerlos acá como un libro o descargarlos en PDF.</p>
     <h3 class="tx-group">Digitalizados</h3>
     <div class="tx-list" id="tx-done"></div>
     <h3 class="tx-group">En proceso</h3>
@@ -1134,12 +1134,12 @@ const TEXTOS = [
     pdfs:[{ f:'Lapeyrette-Historia-de-San-Andres-de-Giles-1941-facsimil.pdf', t:'Descargar PDF (36 MB)' },
           { f:'Lapeyrette-informe-de-investigacion.pdf', t:'Estudio del libro (PDF)' },
           { f:'Lapeyrette-Historia-de-San-Andres-de-Giles-1941-entrega-1.pdf', t:'Transcripción, pp. I–73 (PDF)' }] },
-  { id:'origen1938', estado:'wip', dir:'textos/origen-1938/', paginas:0,
-    titulo:'San Andrés de Giles. Origen y principales hechos de su evolución hasta nuestros días', autor:'Publicación oficial',
-    meta:'Casa «Damiano», Buenos Aires, 1938',
-    desc:'Por ahora está digitalizada la tapa. El resto del libro se suma en las próximas entregas.',
-    estadoTxt:'Digitalización iniciada',
-    pdfs:[] },
+  { id:'origen1938', estado:'done', dir:'textos/origen-1938/', paginas:107, ratio:900/1342,
+    titulo:'San Andrés de Giles. Origen y principales hechos de su evolución hasta nuestros días', autor:'Publicación oficial, con las memorias de Vicente Cutillas',
+    meta:'Municipalidad de San Andrés de Giles · Casa «Damiano», Buenos Aires, 1938',
+    desc:'El libro que editó las memorias de Cutillas: los antecedentes de la merced de Giles, la «Breve memoria del origen y progresos del pueblo de Giles» con sus planos del cementerio, el altar mayor y las calles, las nóminas de autoridades, la biografía de Felipe Santiago Espil y la ley que declaró ciudad a Giles en 1937.',
+    estadoTxt:'Edición facsimilar completa · 107 páginas',
+    pdfs:[{ f:'San-Andres-de-Giles-Origen-y-principales-hechos-1938-facsimil.pdf', t:'Descargar PDF' }] },
 ];
 const pad3 = n => String(n).padStart(3, '0');
 function txCard(b){
@@ -1159,6 +1159,7 @@ function txCard(b){
   el.append(cover, info); return el;
 }
 TEXTOS.forEach(b => $(b.estado === 'done' ? 'tx-done' : 'tx-wip').appendChild(txCard(b)));
+if (!TEXTOS.some(b => b.estado === 'wip')){ $('tx-wip').hidden = true; $('tx-wip').previousElementSibling.hidden = true; }
 $('btn-textos').addEventListener('click', () => openOv('textos', 'tx-close'));
 $('tx-close').addEventListener('click', () => closeOv('textos'));
 
