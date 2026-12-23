@@ -34,10 +34,13 @@ ordenanzas del Honorable Concejo Deliberante, Boletín Oficial municipal, normas
 
 ## Webs de los libros
 
-Tres de los textos digitalizados tienen su propia web, un solo `index.html` dentro de su carpeta, enlazada desde su tarjeta
-en Textos: `textos/garcia-la-otra-historia/`, `textos/lapeyrette-historia-1941/` y `textos/origen-1938/`. Cada una reúne
+Cuatro de los textos digitalizados tienen su propia web, un solo `index.html` dentro de su carpeta, enlazada desde su tarjeta
+en Textos: `textos/garcia-la-otra-historia/`, `textos/lapeyrette-historia-1941/`, `textos/origen-1938/`
+y `textos/garcia-historia-hasta-1930/`. Cada una reúne
 línea histórica, cifras y personajes tomados sólo de ese libro, con la página de cada dato. Las ilustraciones de la de
-Lapeyrette son recreaciones generadas con IA. Para enlazar otra, se agrega `web:true` a su entrada en `TEXTOS`.
+Lapeyrette son recreaciones generadas con IA. La de García hasta 1930 suma una sección
+(«Lote por lote») que cruza los dueños de 39 manzanas con la capa urbana de 1884 del Atlas de Mensuras de Giles;
+los datos del Atlas están copiados dentro de la página, así que si el Atlas cambia hay que rehacerla. Para enlazar otra, se agrega `web:true` a su entrada en `TEXTOS`.
 
 ## Imágenes y licencias
 
