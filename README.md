@@ -32,6 +32,13 @@ Las fuentes de cada hecho figuran en su ficha, con enlace cuando están en líne
 (Municipalidad de San Andrés de Giles), libro del Hospital Municipal, registros de cementerios, buscador de
 ordenanzas del Honorable Concejo Deliberante, Boletín Oficial municipal, normas.gba.gob.ar, INDEC y prensa local y regional.
 
+## Webs de los libros
+
+Tres de los textos digitalizados tienen su propia web, un solo `index.html` dentro de su carpeta, enlazada desde su tarjeta
+en Textos: `textos/garcia-la-otra-historia/`, `textos/lapeyrette-historia-1941/` y `textos/origen-1938/`. Cada una reúne
+línea histórica, cifras y personajes tomados sólo de ese libro, con la página de cada dato. Las ilustraciones de la de
+Lapeyrette son recreaciones generadas con IA. Para enlazar otra, se agrega `web:true` a su entrada en `TEXTOS`.
+
 ## Imágenes y licencias
 
 Las imágenes de Wikimedia Commons conservan su licencia (dominio público o Creative Commons) y su autor, que se

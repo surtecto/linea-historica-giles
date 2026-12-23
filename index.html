@@ -102,6 +102,7 @@ body>.app{height:auto;flex:1 1 auto;min-height:0}
 .tx-btns a.btn{text-decoration:none;color:inherit}
 .tx-btns .btn-read{background:var(--diazo);border-color:var(--diazo);color:var(--sheet)}
 .tx-btns .btn-read:hover{filter:brightness(1.08)}
+.tx-btns a.btn-web{border-color:var(--diazo);color:var(--diazo)}
 .tx-note{font-family:var(--f-read);font-style:italic;font-size:15px;color:var(--ink-2);margin:28px 0 0;max-width:46em}
 @media (max-width:620px){.tx-card{grid-template-columns:92px 1fr;gap:12px;padding:12px}.tx-cover{width:92px}.tx-info h4{font-size:18px}}
 
@@ -1114,7 +1115,7 @@ const TEXTOS = [
     desc:'La vida política, económica y social del partido entre 1930 y 1980, en nueve capítulos por período, con índice temático y fuentes documentales.',
     estadoTxt:'Edición facsimilar completa · 134 páginas',
     pdfs:[{ f:'Garcia-Historia-de-San-Andres-de-Giles-1930-1980.pdf', t:'Descargar PDF' }] },
-  { id:'otrahistoria', estado:'done', dir:'textos/garcia-la-otra-historia/', paginas:179, ratio:900/1336,
+  { id:'otrahistoria', estado:'done', web:true, dir:'textos/garcia-la-otra-historia/', paginas:179, ratio:900/1336,
     titulo:'La Otra Historia. Episodios y estampas gilenses', autor:'Secundino Néstor García',
     meta:'Biblioteca Popular «Alberdi» · Editorial «La Libertad», San Andrés de Giles, mayo de 1991 · tapa del Arq. Aquiles De Simone',
     desc:'Veinte relatos sobre lo que los documentos dicen a medias: María Rosa de Giles y su hijo Pedro, el cura Piñero, los curanderos, los inmigrantes, las romerías, los alambrados, la escuela, el ferrocarril, los clubes y fondas, las postas y los payadores.',
@@ -1126,7 +1127,7 @@ const TEXTOS = [
     desc:'La vida de Vicente Cutillas, nacido en Benferri (Valencia) en 1795, y los primeros tiempos del pueblo: los solares, el juzgado, el cementerio y el templo, con documentos de época.',
     estadoTxt:'Transcripción completa · 67 páginas',
     pdfs:[{ f:'Cutillas-Apuntes-historicos-de-San-Andres-de-Giles.pdf', t:'Descargar PDF' }] },
-  { id:'lapeyrette', estado:'done', dir:'textos/lapeyrette-historia-1941/', paginas:186, ratio:900/1364,
+  { id:'lapeyrette', estado:'done', web:true, dir:'textos/lapeyrette-historia-1941/', paginas:186, ratio:900/1364,
     titulo:'Historia de la Ciudad y del Partido de San Andrés de Giles', autor:'Víctor Alberto Lapeyrette',
     meta:'Edición del autor · Imprenta «Herrera», Mercedes, 1941 · tapa de A. Dipaula',
     desc:'Desde las tolderías querandíes hasta 1940: la capilla de la Cañada, los curas y jueces de paz, las instituciones, el comercio y los vecinos. Facsímil del ejemplar completo, de tapa a contratapa. Al ejemplar escaneado le faltan las páginas 84–85, 118–119 y 134–135. Se suma un estudio sobre el autor y el libro.',
@@ -1134,7 +1135,7 @@ const TEXTOS = [
     pdfs:[{ f:'Lapeyrette-Historia-de-San-Andres-de-Giles-1941-facsimil.pdf', t:'Descargar PDF (36 MB)' },
           { f:'Lapeyrette-informe-de-investigacion.pdf', t:'Estudio del libro (PDF)' },
           { f:'Lapeyrette-Historia-de-San-Andres-de-Giles-1941-entrega-1.pdf', t:'Transcripción, pp. I–73 (PDF)' }] },
-  { id:'origen1938', estado:'done', dir:'textos/origen-1938/', paginas:107, ratio:900/1342,
+  { id:'origen1938', estado:'done', web:true, dir:'textos/origen-1938/', paginas:107, ratio:900/1342,
     titulo:'San Andrés de Giles. Origen y principales hechos de su evolución hasta nuestros días', autor:'Publicación oficial, con las memorias de Vicente Cutillas',
     meta:'Municipalidad de San Andrés de Giles · Casa «Damiano», Buenos Aires, 1938',
     desc:'El libro que editó las memorias de Cutillas: los antecedentes de la merced de Giles, la «Breve memoria del origen y progresos del pueblo de Giles» con sus planos del cementerio, el altar mayor y las calles, las nóminas de autoridades, la biografía de Felipe Santiago Espil y la ley que declaró ciudad a Giles en 1937.',
@@ -1155,6 +1156,7 @@ function txCard(b){
   info.querySelector('.tx-meta').textContent = b.meta; info.querySelector('.tx-desc').textContent = b.desc;
   const btns = info.querySelector('.tx-btns');
   if (b.paginas){ const r = document.createElement('button'); r.className = 'btn btn-read'; r.type = 'button'; r.textContent = 'Leer como libro'; r.onclick = () => openBook(b); btns.appendChild(r); }
+  if (b.web){ const w = document.createElement('a'); w.className = 'btn btn-web'; w.href = b.dir; w.target = '_blank'; w.rel = 'noopener'; w.textContent = 'Ver la web del libro'; w.setAttribute('aria-label', 'Ver la web de ' + b.titulo + ' (se abre en otra pestaña)'); btns.appendChild(w); }
   b.pdfs.forEach(d => { const a = document.createElement('a'); a.className = 'btn'; a.href = b.dir + d.f; a.download = d.f; a.textContent = d.t; btns.appendChild(a); });
   el.append(cover, info); return el;
 }
