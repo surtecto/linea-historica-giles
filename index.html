@@ -2,6 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
+<script>try{const t=localStorage.getItem('giles-version');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch{}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Línea histórica de San Andrés de Giles, de 1699 a hoy: 240 hechos del pueblo y del campo, con fotos, planos y censos. Abierta a los aportes de las familias.">
 <meta name="author" content="Juan Patricio Addesso · Surtectura’s">
@@ -134,6 +135,27 @@ body>.app{height:auto;flex:1 1 auto;min-height:0}
 #lc-range{flex:1;max-width:520px;accent-color:#D86E05}
 .lc-pg{white-space:nowrap;min-width:9.5em;text-align:center;font-size:13px;font-stretch:88%;letter-spacing:.06em;color:#DCEBFA}
 @media (max-width:620px){.lc-dl-l{display:none}.lc-actions .lc-dl{padding:6px 10px}.lc-t h2{font-size:16px}.lc-pg{min-width:7em}}
+/* Barra del Plan SAG, igual a la de las otras webs del Plan */
+.planbar{flex:none;position:relative;z-index:10;background:#1C1A14;color:#F4F0E6;border-bottom:3px solid #4A7C3F;font-family:var(--f-ui);font-weight:500;font-size:14px;line-height:1}
+.pb-in{height:41px;display:flex;align-items:center;gap:4px;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px));overflow-x:auto;scrollbar-width:none;white-space:nowrap}
+.pb-in::-webkit-scrollbar{display:none}
+.planbar a{color:#F4F0E6;text-decoration:none;padding:7px 10px;border-radius:3px;flex:none}
+.planbar a:hover{background:rgba(244,240,230,.12)}
+.planbar a:focus-visible{outline:2px solid #C8973A;outline-offset:1px}
+.planbar a.pb-home{background:#C8973A;color:#1C1A14;font-weight:600;padding:7px 12px}
+.planbar a.pb-home:hover{background:#D9AA4E}
+.pb-sep{flex:none;width:1px;height:20px;background:rgba(244,240,230,.3);margin:0 6px}
+.pb-here{flex:none;padding:7px 10px;box-shadow:inset 0 -2px 0 #7BAF5E;font-weight:600}
+.pb-plan{display:flex;gap:2px;margin-left:auto;flex:none}
+.pb-plan a{color:#CFC8B4}
+@media (max-width:1060px){.pb-plan{display:none}}
+@media (max-width:700px){.pb-in{height:38px}.planbar{font-size:13px}.planbar a{padding:6px 8px}.pb-here{display:none}.pb-sep{display:none}}
+.planbar .pb-ver{flex:none;display:inline-flex;align-items:center;gap:7px;margin-left:8px;min-height:0;padding:6px 10px;border:1px solid rgba(244,240,230,.4);border-radius:3px;background:transparent;color:#F4F0E6;font:inherit;cursor:pointer}
+.planbar .pb-ver:hover{background:rgba(244,240,230,.12);border-color:#F4F0E6}
+.planbar .pb-ver:focus-visible{outline:2px solid #C8973A;outline-offset:1px}
+.pb-ver i{width:13px;height:13px;border-radius:50%;border:1.5px solid currentColor;background:linear-gradient(90deg,currentColor 50%,transparent 50%)}
+@media (max-width:1060px){.planbar .pb-ver{margin-left:auto}}
+
 /* Cartel de obra */
 .obra{align-self:center;flex:none;display:inline-flex;align-items:stretch;border:1.5px solid var(--amarillo);color:var(--amarillo);font-family:var(--f-ui);font-stretch:78%;font-weight:700;font-size:11.5px;letter-spacing:.13em;text-transform:uppercase;line-height:1;transform:rotate(-1.2deg);cursor:default}
 .obra i{width:15px;flex:none;background:repeating-linear-gradient(-45deg,var(--amarillo) 0 4px,transparent 4px 8px)}
@@ -424,6 +446,15 @@ body>.app{height:auto;flex:1 1 auto;min-height:0}
 </style>
 </head>
 <body>
+
+<nav class="planbar" aria-label="Volver al Plan SAG"><div class="pb-in">
+  <a class="pb-home" href="https://surtecto.github.io/WEB-Plan-SAG-V3/#educacion">← Volver al Plan SAG</a>
+  <span class="pb-sep" aria-hidden="true"></span>
+  <span class="pb-here" aria-current="page">San Andrés de Giles, su proceso · línea histórica</span>
+  <span class="pb-plan"><a href="https://surtecto.github.io/WEB-Plan-SAG-V3/#sendas">Sendas</a><a href="https://surtecto.github.io/WEB-Plan-SAG-V3/#pueblos">Pueblos</a><a href="https://surtecto.github.io/WEB-Plan-SAG-V3/#educacion">Espacio Educativo</a><a href="https://surtecto.github.io/WEB-Plan-SAG-V3/#documentos">Documentos</a><a href="https://surtecto.github.io/WEB-Plan-SAG-V3/#participacion">Participar</a></span>
+  <button class="pb-ver" id="version" type="button"><i aria-hidden="true"></i><span>Versión oscura</span></button>
+</div></nav>
+<script>{const b=document.getElementById('version'),r=document.documentElement,m=matchMedia('(prefers-color-scheme:dark)'),osc=()=>r.dataset.theme?r.dataset.theme==='dark':m.matches,di=()=>{b.lastElementChild.textContent=osc()?'Versión clara':'Versión oscura'};b.onclick=()=>{const t=osc()?'light':'dark';r.dataset.theme=t;try{localStorage.setItem('giles-version',t)}catch{}};m.addEventListener('change',di);new MutationObserver(di).observe(r,{attributes:true,attributeFilter:['data-theme']});addEventListener('storage',e=>{if(e.key==='giles-version'&&(e.newValue==='dark'||e.newValue==='light'))r.dataset.theme=e.newValue});di()}</script>
 <div class="app" id="app">
   <header class="top">
     <div class="mast">
